@@ -1,14 +1,64 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Mi Panel de Actividades</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="stylesheet" href="css/estilos.css">
+  <title>Mi panel de actividades</title>
 </head>
 <body>
-    <h1>Practica No.1</h1>
-    <script>
-        // Aquí haremos la prueba del paso 4
-        console.log("hola");
-    </script>
+
+  <!-- Encabezado principal de la aplicación -->
+  <header>
+    <h1>Mi panel de actividades</h1>
+  </header>
+
+  <!-- Contenido principal -->
+  <main>
+
+    <!-- Sección 1: Tareas existentes -->
+    <section>
+      <h2>Tareas de hoy</h2>
+      <ul>
+        <li>Comprar café <span class="badge-prioridad">alta</span></li>
+        <li>Revisar correos pendientes <span class="badge-prioridad">media</span></li>
+        <li>Organizar documentos <span class="badge-prioridad">baja</span></li>
+      </ul>
+    </section>
+
+    <!-- Sección 2: Formulario para nueva tarea -->
+    <section>
+      <h2>Nueva tarea</h2>
+      <form>
+        <div>
+          <label for="titulo">Título de la tarea</label>
+          <input type="text" id="titulo" required maxlength="80">
+        </div>
+
+        <div>
+          <label for="descripcion">Descripción</label>
+          <textarea id="descripcion"></textarea>
+        </div>
+
+        <div>
+          <label for="prioridad">Prioridad</label>
+          <select id="prioridad">
+            <option value="baja">baja</option>
+            <option value="media">media</option>
+            <option value="alta">alta</option>
+          </select>
+        </div>
+
+        <button type="submit">Crear tarea</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <p>Panel de actividades, hecho con HTML</p>
+  </footer>
+
 </body>
 </html>
